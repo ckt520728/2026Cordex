@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RA｜JAK 抑制劑治療前後的血清蛋白與 AlphaFold 預測</title>
+<style>
+__STYLE__
+header aside{background:#e1f5f2;color:#07625c}
+main{padding-bottom:30px}
+h1{line-height:1.35;margin:24px 0 8px}
+#choices{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}
+#choices button{display:flex;justify-content:space-between;align-items:center;gap:6px;text-align:left;padding:12px 18px;color:#163745;border-color:#c9dcdf}
+#choices button[aria-pressed=true]{border-color:#00786f;box-shadow:inset 0 -3px #00786f;background:#e6f5f2}
+#choices b{font-size:20px}
+#choices strong{color:#00786f}
+#choices small{display:block;font-weight:500}
+#proteinInfo a,footer a{border:0;text-decoration:underline;padding:0}
+#proteinInfo .row{margin:0}
+#proteinInfo section{margin:12px 0;padding:10px;gap:6px}
+#proteinInfo section strong{font-size:20px}
+#proteinInfo h2{line-height:1.3}
+#sourceBadge{color:#144863}
+#paeGrid{display:grid;grid-template-columns:230px 1fr;gap:20px;align-items:center;margin-top:12px}
+#pae{width:100%;display:block;outline:1px solid #d7e4e6}
+#paeNotes p{margin-bottom:8px}
+#readout{font-variant-numeric:tabular-nums}
+#key{margin:8px 0 3px;background:linear-gradient(to right,#00674e,#f4faf6);height:8px}
+#paeGrid .row{margin:0}
+#confidence{image-rendering:pixelated}
+@media(max-width:720px){#choices{gap:6px}#choices button{display:block;padding:8px}#choices b{font-size:16px}#choices small{font-size:11px}#paeGrid{grid-template-columns:1fr}#paeGrid>div:first-child{width:200px;margin:auto}h1{font-size:22px}}
+</style>
+<header><div><strong>ICMOL</strong>類風濕性關節炎研究<aside>文獻資料 · 預測結構</aside></div></header>
+<main>
+<h1>JAK 抑制劑治療後，哪些血清蛋白改變了？</h1>
+<p>Chen 等人（2026）以 Olink Explore 384 比較 42 位患者基線與第 6 個月的血清。下列方向來自 23 位反應者的群體結果，作者報告變化幅度均小於兩倍。點選蛋白查看公開的單鏈預測。</p>
+<div id="choices" aria-label="反應組的變化方向"></div>
+<select hidden id="protein" aria-label="蛋白質"></select>
+<article>
+<div class="structure">
+<div>
+<div class="molecule"><div class="row"><b id="sourceBadge"></b><button id="resetView">重設視角</button></div>
+<canvas id="backbone" tabindex="0" aria-label="蛋白質 Cα 軌跡，可拖曳或使用方向鍵旋轉"></canvas>
+<div class="row"><label><input type="checkbox" id="focusDomain"> 只看 PAE 推估區段 <span id="range"></span></label><span id="residue"></span></div>
+</div>
+<div class="row"><small>拖曳旋轉 · 懸停查看殘基 · 方向鍵可操作</small><div><button id="zoomOut" aria-label="縮小">−</button> <button id="zoomIn" aria-label="放大">＋</button></div></div>
+</div>
+<div id="proteinInfo"></div>
+</div>
+</article>
+<article>
+<h2>如何判讀區段的相對位置？</h2>
+<div id="paeGrid"><div><canvas id="pae" aria-label="PAE 殘基對預測誤差熱圖"></canvas><div id="key"></div><div class="row"><small>0 Å</small><small>31 Å</small></div></div>
+<div id="paeNotes"><p id="interpret"></p><p>PAE 估計以一個殘基作為對齊基準時，另一個殘基的位置誤差。兩軸由左至右、由上至下皆為序列位置。深綠代表較低誤差。橘框為程式估計的區段，無法據此確立實驗結構域邊界。</p>
+<b id="readout">將游標移到圖上查看殘基對的誤差。</b></div></div>
+</article>
+<article><h2>研究範圍與資料來源</h2>
+<p>42 人中有 23 人反應良好或中等，另 19 人反應不佳。治療包括 baricitinib（12 人）、tofacitinib（14 人）及 upadacitinib（16 人），皆屬口服小分子 JAK 抑制劑。研究以抗體為基礎的鄰近延伸分析量測蛋白，未提供可供 OMIXIS 處理的質譜峰表。</p>
+<p>每人變化量定義為第 6 個月 NPX 減基線 NPX。原文未提供逐人配對資料，本頁不重建個人數值。IL-12B 的基線組間差異另計。蛋白濃度訊號的變化無法證明治療造成構形改變。</p>
+<details><summary>查看三個蛋白的結構摘要與計算方式</summary><div id="summary"></div>
+<p>採用 AlphaFold DB v6 單鏈模型，逐一比對人類 UniProtKB 全長序列與 mmCIF Cα。全域 pLDDT 與百分比取自資料庫 metadata。逐殘基值取自 mmCIF 的 B-factor 欄，兩者的平均值可能有小幅差異。分子量採 UniProt 全長序列值，未納入成熟加工與糖基化。</p></details>
+<footer><a href="https://doi.org/10.1186/s13075-026-03880-0">Chen 等人，Table 1 與 Fig. 3B</a>
+<a href="https://www.uniprot.org/help/license">UniProtKB</a>
+<a href="https://alphafold.ebi.ac.uk/">AlphaFold DB · DeepMind 與 EMBL-EBI</a>
+<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
+結構呈現已簡化為 Cα 軌跡並依信心著色。僅供研究判讀。</footer></article>
+</main>
+<script type="application/json" id="data">__DATA__</script>
+<script>__HELPERS__</script>
+<script>
+__VIEWER__
+const d=JSON.parse($('data').textContent)
+const label=p=>p.gene==='IL17A'?'IL-17A':p.gene
+const span=p=>p.start+'–'+p.end
+const colors=['#164dba','#36b8de','#efc527','#ee732b']
+const band=s=>s>90?0:s>=70?1:s>=50?2:3
+for(const p of d.proteins){
+ $('protein').add(new Option(label(p),p.accession))
+ const b=document.createElement('button')
+ b.value=p.accession
+ b.innerHTML='<div><b>'+esc(label(p))+'</b><small>'+esc(p.accession)+'</small></div><strong>'+(p.direction==='下降'?'↓ ':'↑ ')+esc(p.direction)+'</strong>'
+ b.onclick=()=>{$('protein').value=p.accession;$('protein').onchange()}
+ $('choices').append(b)
+}
+$('summary').innerHTML=table(d.proteins.map(p=>({蛋白:label(p),反應組:p.direction,UniProt:p.accession,長度:p.residues,'全域 pLDDT':p.global_plddt,'Cα 平均':p.mean_plddt,'<50 (%)':p.very_low_pct,'>90 (%)':p.very_high_pct,'PAE 推估區段':span(p)})))
+function showPAE(p){
+ const c=$('pae'),ctx=c.getContext('2d'),n=p.residues,raw=atob(d.pae[p.accession])
+ c.width=c.height=n
+ const pixels=ctx.createImageData(n,n)
+ for(let i=0;i<raw.length;i++){
+   const t=raw.charCodeAt(i)/31
+   pixels.data.set([244*t,103+147*t,78+168*t,255],4*i)
+ }
+ ctx.putImageData(pixels,0,0)
+ ctx.strokeStyle='#eb7629';ctx.lineWidth=n/115
+ ctx.strokeRect(p.start-1,p.start-1,p.end-p.start+1,p.end-p.start+1)
+ $('interpret').textContent=label(p)+' 的 PAE 分析辨識出一段相對穩定的區域，涵蓋第 '+span(p)+' 個殘基。勾選「只看 PAE 推估區段」可單獨檢視。'
+ $('readout').textContent='將游標移到圖上查看殘基對的誤差。'
+ c.onpointermove=e=>{
+   const x=Math.min(n-1,Math.floor(e.offsetX/c.clientWidth*n)),y=Math.min(n-1,Math.floor(e.offsetY/c.clientHeight*n))
+   $('readout').textContent='橫軸 '+(x+1)+' · 縱軸 '+(y+1)+'　PAE '+raw.charCodeAt(y*n+x)+' Å'
+ }
+}
+bindBackbone(d,colors,band,(p,points,inspect)=>{
+ for(const b of $('choices').children)b.setAttribute('aria-pressed',b.value===p.accession)
+ $('range').textContent=span(p)
+ $('sourceBadge').textContent=label(p)+' · AlphaFold DB v6 單鏈預測'
+ $('proteinInfo').innerHTML='<h2>'+esc(p.name)+'</h2><p><a href="https://www.uniprot.org/uniprotkb/'+p.accession+'/entry">'+p.accession+'</a>　·　<a href="https://alphafold.ebi.ac.uk/entry/'+p.accession+'">'+p.model+'</a></p>'+
+ stats({'全長序列':p.residues+' aa','序列分子量':(p.uniprot_da/1000).toFixed(3)+' kDa','全域 pLDDT':p.global_plddt,'PAE 推估區段':span(p)})+
+ '<h3>局部信心 pLDDT</h3><canvas id="confidence" aria-label="逐殘基信心"></canvas><div class="legend">'+
+ ['>90','70–90','50–<70','<50'].map((x,i)=>'<span><i style="background:'+colors[i]+'"></i>'+x+'</span>').join('')+
+ '</div><p>極高 '+p.very_high_pct+'%　·　極低 '+p.very_low_pct+'% </p><small>分數低於 50 的區段不宜解讀。</small><p class="notice">'+esc(p.caveat)+'</p>'
+ const strip=$('confidence'),g=strip.getContext('2d')
+ strip.width=points.length;strip.height=1
+ points.forEach((r,i)=>{g.fillStyle=colors[band(r.plddt)];g.fillRect(i,0,1,1)})
+ strip.onpointermove=e=>inspect(points[Math.floor(e.offsetX/strip.clientWidth*points.length)])
+ strip.onpointerleave=()=>inspect()
+ showPAE(p)
+})
+</script></html>

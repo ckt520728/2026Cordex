@@ -1,0 +1,7 @@
+{
+  "tsv_error": "⚠ MS3D.csv　CSV 第 2 列 intensity 與 TSV 不符，請核對或留白",
+  "reset": true,
+  "drag_rotation": true,
+  "empty_ok": true,
+  "js_errors": []
+}

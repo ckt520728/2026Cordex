@@ -1,0 +1,20 @@
+﻿....                                                                     [100%]
+4 passed, 60 deselected in 3.64s
+V1-808ce27732254d81 123
+................................................................         [100%]
+64 passed in 9.89s
+V1-9813b715d5a64859 123
+V2a-75c3b16360124e7b 123
+V2b-0b25fd51852e4b96 123
+V2c-4937324fba5e4aae 3
+V3-2ae9bac704564e24 123
+ALL-eb9cf9bbb5894c80 123
+MS3D-525341f882de45d7 2
+V1 PASS [-3.0, 2.0, None, 2]
+V2a PASS [1.0, -1.0, 1.0, None]
+V2b PASS [4.0]
+V2c PASS [2.0, '無法採樣', '未檢出', '漏採']
+V3 PASS [3.0, -2.0, 2.5, 2.5495097567963922]
+ALL PASS [7, 123, 120]
+MS3D PASS [6, 3, 2, 140, 79.0, 8, 10.0, 5, 12, 86.25, 'ambiguous', 'unidentified', 'no_model']
+{'PineBioML': '237218ee9c6a036d0780073599f0f791c6230b4a', 'omixis': 'ccc9908920112cfbe9bfdb36798607f37e2be440', 'version': '1.3.0.8', 'source': '官方標準品加合成強度，未執行 OMIXIS', 'shape': [3, 2], 'dropped': ['ms_147.07925_0.5062'], 'train': 2}

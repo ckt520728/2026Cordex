@@ -1,0 +1,37 @@
+[
+  {
+    "case": "V1",
+    "run_id": "V1-0d16ba322a384958",
+    "AUPRC": 0.8006917508622537
+  },
+  {
+    "case": "V2a",
+    "run_id": "V2a-11b7a103ae3043b1"
+  },
+  {
+    "case": "V2b",
+    "run_id": "V2b-00a6515a553443f7",
+    "AUPRC": 0.8071911659938529
+  },
+  {
+    "case": "V2c",
+    "run_id": "V2c-de9cecfa8c6c45f2"
+  },
+  {
+    "case": "V3",
+    "run_id": "V3-21f4be383c4043b4",
+    "MAE": 12.05873104875965
+  },
+  {
+    "case": "ALL",
+    "run_id": "ALL-6d9a293a58ae4650",
+    "AUPRC": 0.7304726457117762
+  },
+  {
+    "case": "MS3D",
+    "run_id": "MS3D-1718e5c87b0241c5",
+    "proteins": 2,
+    "residues": 140,
+    "offline": true
+  }
+]

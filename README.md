@@ -2,6 +2,10 @@
 
 Project workspace initialized on 2026-05-05.
 
+## ICMOL 2026 多模態研究工作台
+
+[引擎與安裝說明](outputs/20261221-icmol-multimodal-ml/) · [RA 血清蛋白與 AlphaFold 3D 報告](outputs/20261221-icmol-multimodal-ml/evidence/ra-jak/RA-JAK-AlphaFold.html) · [驗收與踩坑紀錄](2026-12-21-icmol-2026-multimodal-ml-wrap-up-pitfalls.md)
+
 ## Live presentations (GitHub Pages)
 
 - **David Sussillo — 從 FORCE 到 Population Dynamics（互動簡報）**：

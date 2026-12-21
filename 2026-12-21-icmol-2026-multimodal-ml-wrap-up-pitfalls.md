@@ -10,14 +10,32 @@ tags:
   - pinebioml
   - omixis
   - lessons-learned
-status: completed
+type: task-wrap-up
+status: partial
 project: ICMOL 2026 Multi-modality ML
 skill: clinical-multimodal-ml-audit
 ---
 
 # ICMOL 2026 多模態資料與機器學習引擎｜專案收工與踩坑紀錄
 
-## 結論
+## 2026-12-21 增補｜體液質譜與 AlphaFold DB
+
+[程式與重跑方式](outputs/20261221-icmol-multimodal-ml/README.md) · [RA 互動報告](outputs/20261221-icmol-multimodal-ml/evidence/ra-jak/RA-JAK-AlphaFold.html) · [MS3D 合成示範](outputs/20261221-icmol-multimodal-ml/evidence/ms3d/browser/MS3D.html) · [驗收摘要](outputs/20261221-icmol-multimodal-ml/audit.md)
+
+本版加入 MS3D 與 RA 文獻結構對照。乾淨工作副本通過 64 項測試及七案瀏覽器下載。PTX3、FGF19、IL-17A 共 752 個殘基已與 UniProtKB 全長序列核對。公開的 AlphaFold DB v6 結構已實測。OMIXIS 真實執行、完整跨平台流程及本次獨立稽核仍為 BLOCKED。
+
+|問題|處理及重驗|
+|---|---|
+|OMIXIS 可給定量峰，化合物註解無法確認蛋白身分。|MS3D 必須有額外的蛋白鑑定與唯一胜肽對照。未定位的峰保留在 QC。|
+|RA 研究使用 Olink，沒有原始質譜峰。|另建文獻參考報告。僅呈現反應組變化方向，避免虛構個人 NPX 與質譜證據。|
+|PTX3 搜尋也命中 PITX3，且單鏈預測不足以代表天然八聚體。|核對人類主基因名、accession、全長序列與模型版本，局部信心和相對位置誤差分開解讀。|
+|未帶 Reference ZIP 時，重建拋出 StopIteration。|保留 DOI、Fig. 3B 與文章指紋，無 ZIP 時明列本機未核對原文。有 ZIP 時必須驗證指紋。|
+
+下方為增補前的六案基線紀錄，先前獨立稽核只涵蓋該版本。
+
+---
+
+## 原六案基線結論
 
 本次完成 **ICMOL 2026 本機可重現多模態研究工作台** 之 Phase 2 收尾補漏、Phase 3 **獨立稽核（Gemini Carbon High）**、瀏覽器端到端實測與本機 Flask 伺服器驗證，並將整套工程與獨立稽核規範沉澱為可重複使用技能 `clinical-multimodal-ml-audit`。
 

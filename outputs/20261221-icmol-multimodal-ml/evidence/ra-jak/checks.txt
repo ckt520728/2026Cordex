@@ -1,0 +1,19 @@
+﻿....                                                                     [100%]
+4 passed, 58 deselected in 2.75s
+V1-6f5a38f6c6fa4a24 123
+..............................................................           [100%]
+62 passed in 9.40s
+V1-6d8fc6decb1d43c4 123
+V2a-271fbb4c41df451c 123
+V2b-c32325d22ca54bb1 123
+V2c-3adc07dfb8e446ff 3
+V3-12d99050b0f24cc3 123
+ALL-d1ac81d396b9462d 123
+MS3D-ff0e18231c9d40e4 2
+V1 PASS [-3.0, 2.0, None, 2]
+V2a PASS [1.0, -1.0, 1.0, None]
+V2b PASS [4.0]
+V2c PASS [2.0, '無法採樣', '未檢出', '漏採']
+V3 PASS [3.0, -2.0, 2.5, 2.5495097567963922]
+ALL PASS [7, 123, 120]
+MS3D PASS [6, 3, 2, 140, 79.0, 8, 10.0, 5, 12, 86.25, 'ambiguous', 'unidentified', 'no_model']

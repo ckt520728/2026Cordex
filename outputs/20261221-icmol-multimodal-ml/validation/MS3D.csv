@@ -1,0 +1,7 @@
+subject_id,visit_id,sample_id,modality,acquired_at,available_at,index_time,unit,batch,site,source_version,qc_flag,missing_reason,specimen,mz,rt,intensity,lod,id_status,id_ref,protein_q,accession,peptide
+A,B,S1,MS3D,2026-01-01T08:00:00+08:00,2026-01-01T08:00:00+08:00,2026-01-01T08:00:00+08:00,intensity,b1,demo,synthetic-v1,PASS,,plasma,510.5,2.1,123,10,unique,synthetic-search-v1/1,0.005,DEMO1,RQVCKAFM
+B,B,S2,MS3D,2026-01-01T08:00:00+08:00,2026-01-01T08:00:00+08:00,2026-01-01T08:00:00+08:00,intensity,b1,demo,synthetic-v1,PASS,,plasma,510.5,2.1,456,10,unique,synthetic-search-v1/2,0.005,DEMO1,RQVCKAFM
+A,B,S1,MS3D,2026-01-01T08:00:00+08:00,2026-01-01T08:00:00+08:00,2026-01-01T08:00:00+08:00,intensity,b1,demo,synthetic-v1,PASS,,plasma,620.7,3.2,325,10,unique,synthetic-search-v1/3,0.005,DEMO2,IFYMCADP
+B,B,S2,MS3D,2026-01-01T08:00:00+08:00,2026-01-01T08:00:00+08:00,2026-01-01T08:00:00+08:00,intensity,b1,demo,synthetic-v1,PASS,,plasma,620.7,3.2,175,10,group,synthetic-search-v1/4,0.005,DEMO1;DEMO2,
+A,B,S1,MS3D,2026-01-01T08:00:00+08:00,2026-01-01T08:00:00+08:00,2026-01-01T08:00:00+08:00,intensity,b1,demo,synthetic-v1,PASS,,plasma,720.3,5.1,187,10,unknown,,,,
+B,B,S2,MS3D,2026-01-01T08:00:00+08:00,2026-01-01T08:00:00+08:00,2026-01-01T08:00:00+08:00,intensity,b1,demo,synthetic-v1,PASS,,plasma,720.3,5.1,80,10,unique,synthetic-search-v1/6,0.005,DEMO3,VMKALGFK

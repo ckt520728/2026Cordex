@@ -1,0 +1,13 @@
+{
+  "modelEntityId": "AF-DEMO1-F1",
+  "uniprotAccession": "DEMO1",
+  "sequence": "PAGFRQVCKAFMAEPMFNTATQHEYHCCTPTRMYINTPVNRAFGCFDGPIIFGWPPEREIYPNQTSFAHGFWVHQIWLGF",
+  "sequenceStart": 1,
+  "sequenceEnd": 80,
+  "latestVersion": 1,
+  "taxId": 9606,
+  "isComplex": false,
+  "uniprotDescription": "合成示範蛋白 1",
+  "gene": "SIM1",
+  "simulated": true
+}

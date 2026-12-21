@@ -1,0 +1,1298 @@
+{
+  "repeat": {
+    "V1": {
+      "round1_run_id": "V1-5a1c94a2bfbc41b1",
+      "round2_run_id": "V1-8aca0a685d724ab2",
+      "input_sha256": "87c88b571e89bb8aa807cca79433e34b47b55cd09c101ff40fa8caf4c8696e82",
+      "rows": 246,
+      "subjects": 123,
+      "csv_comparisons": {
+        "age_bias.csv": {
+          "rows": 0,
+          "cols": 2,
+          "max_abs_diff": 0.0
+        },
+        "calibration.csv": {
+          "rows": 35,
+          "cols": 4,
+          "max_abs_diff": 0.0
+        },
+        "comparisons.csv": {
+          "rows": 20,
+          "cols": 6,
+          "max_abs_diff": 0.0
+        },
+        "contributions.csv": {
+          "rows": 270,
+          "cols": 3,
+          "max_abs_diff": 0.0
+        },
+        "coverage.csv": {
+          "rows": 10,
+          "cols": 4,
+          "max_abs_diff": 0.0
+        },
+        "features.csv": {
+          "rows": 119,
+          "cols": 9,
+          "max_abs_diff": 0.0
+        },
+        "input.csv": {
+          "rows": 246,
+          "cols": 19,
+          "max_abs_diff": 0.0
+        },
+        "metrics.csv": {
+          "rows": 9,
+          "cols": 6,
+          "max_abs_diff": 0.0
+        },
+        "oof.csv": {
+          "rows": 89,
+          "cols": 3,
+          "max_abs_diff": 0.0
+        },
+        "predictions.csv": {
+          "rows": 30,
+          "cols": 11,
+          "max_abs_diff": 0.0
+        },
+        "qc.csv": {
+          "rows": 7,
+          "cols": 5,
+          "max_abs_diff": 0.0
+        },
+        "records.csv": {
+          "rows": 121,
+          "cols": 18,
+          "max_abs_diff": 0.0
+        },
+        "split.csv": {
+          "rows": 119,
+          "cols": 4,
+          "max_abs_diff": 0.0
+        }
+      },
+      "max_abs_diff_across_all_csv": 0.0,
+      "status": "PASS"
+    },
+    "V2a": {
+      "round1_run_id": "V2a-cd3ff5628906442d",
+      "round2_run_id": "V2a-f64b2c7313404b48",
+      "input_sha256": "2c6fe90d0fdfb2b56a8c711232484cea10a2b7e6216e89333bbfe63112fe656e",
+      "rows": 246,
+      "subjects": 123,
+      "csv_comparisons": {
+        "input.csv": {
+          "rows": 246,
+          "cols": 20,
+          "max_abs_diff": 0.0
+        },
+        "qc.csv": {
+          "rows": 36,
+          "cols": 5,
+          "max_abs_diff": 0.0
+        },
+        "records.csv": {
+          "rows": 123,
+          "cols": 4,
+          "max_abs_diff": 0.0
+        }
+      },
+      "max_abs_diff_across_all_csv": 0.0,
+      "status": "PASS"
+    },
+    "V2b": {
+      "round1_run_id": "V2b-a20995b2e6a04f8e",
+      "round2_run_id": "V2b-859937a7ee814c02",
+      "input_sha256": "047d5152e8b04d7294d6b9623af96184f9f578c16f16df2d7706d4392b465837",
+      "rows": 123,
+      "subjects": 123,
+      "csv_comparisons": {
+        "age_bias.csv": {
+          "rows": 0,
+          "cols": 2,
+          "max_abs_diff": 0.0
+        },
+        "calibration.csv": {
+          "rows": 29,
+          "cols": 4,
+          "max_abs_diff": 0.0
+        },
+        "comparisons.csv": {
+          "rows": 20,
+          "cols": 6,
+          "max_abs_diff": 0.0
+        },
+        "contributions.csv": {
+          "rows": 341,
+          "cols": 3,
+          "max_abs_diff": 0.0
+        },
+        "coverage.csv": {
+          "rows": 10,
+          "cols": 4,
+          "max_abs_diff": 0.0
+        },
+        "features.csv": {
+          "rows": 123,
+          "cols": 11,
+          "max_abs_diff": 0.0
+        },
+        "input.csv": {
+          "rows": 123,
+          "cols": 24,
+          "max_abs_diff": 0.0
+        },
+        "metrics.csv": {
+          "rows": 9,
+          "cols": 6,
+          "max_abs_diff": 0.0
+        },
+        "oof.csv": {
+          "rows": 92,
+          "cols": 3,
+          "max_abs_diff": 0.0
+        },
+        "predictions.csv": {
+          "rows": 31,
+          "cols": 11,
+          "max_abs_diff": 0.0
+        },
+        "qc.csv": {
+          "rows": 0,
+          "cols": 2,
+          "max_abs_diff": 0.0
+        },
+        "records.csv": {
+          "rows": 123,
+          "cols": 14,
+          "max_abs_diff": 0.0
+        },
+        "split.csv": {
+          "rows": 123,
+          "cols": 4,
+          "max_abs_diff": 0.0
+        }
+      },
+      "max_abs_diff_across_all_csv": 0.0,
+      "status": "PASS"
+    },
+    "V2c": {
+      "round1_run_id": "V2c-e5236f57abc64a02",
+      "round2_run_id": "V2c-f33188a8fc2948fa",
+      "input_sha256": "4c711150c265a58004277087a6be4b937d7bf8815164750760bb3aaf9ba6151e",
+      "rows": 9,
+      "subjects": 3,
+      "csv_comparisons": {
+        "input.csv": {
+          "rows": 9,
+          "cols": 19,
+          "max_abs_diff": 0.0
+        },
+        "qc.csv": {
+          "rows": 3,
+          "cols": 5,
+          "max_abs_diff": 0.0
+        },
+        "records.csv": {
+          "rows": 9,
+          "cols": 6,
+          "max_abs_diff": 0.0
+        }
+      },
+      "max_abs_diff_across_all_csv": 0.0,
+      "status": "PASS"
+    },
+    "V3": {
+      "round1_run_id": "V3-6face6b80d164086",
+      "round2_run_id": "V3-0d7db40317a845f7",
+      "input_sha256": "26058563404c9371ea6ee944e6d8f121ea9176f95db0a1fed82fef3414a2efd7",
+      "rows": 123,
+      "subjects": 123,
+      "csv_comparisons": {
+        "age_bias.csv": {
+          "rows": 66,
+          "cols": 4,
+          "max_abs_diff": 0.0
+        },
+        "bag.csv": {
+          "rows": 30,
+          "cols": 6,
+          "max_abs_diff": 0.0
+        },
+        "calibration.csv": {
+          "rows": 0,
+          "cols": 2,
+          "max_abs_diff": 0.0
+        },
+        "comparisons.csv": {
+          "rows": 28,
+          "cols": 6,
+          "max_abs_diff": 0.0
+        },
+        "contributions.csv": {
+          "rows": 120,
+          "cols": 3,
+          "max_abs_diff": 0.0
+        },
+        "coverage.csv": {
+          "rows": 12,
+          "cols": 4,
+          "max_abs_diff": 0.0
+        },
+        "fallback.csv": {
+          "rows": 3,
+          "cols": 4,
+          "max_abs_diff": 0.0
+        },
+        "features.csv": {
+          "rows": 123,
+          "cols": 4,
+          "max_abs_diff": 0.0
+        },
+        "input.csv": {
+          "rows": 123,
+          "cols": 17,
+          "max_abs_diff": 0.0
+        },
+        "metrics.csv": {
+          "rows": 11,
+          "cols": 5,
+          "max_abs_diff": 0.0
+        },
+        "oof.csv": {
+          "rows": 90,
+          "cols": 4,
+          "max_abs_diff": 0.0
+        },
+        "predictions.csv": {
+          "rows": 30,
+          "cols": 13,
+          "max_abs_diff": 0.0
+        },
+        "qc.csv": {
+          "rows": 3,
+          "cols": 5,
+          "max_abs_diff": 0.0
+        },
+        "records.csv": {
+          "rows": 123,
+          "cols": 7,
+          "max_abs_diff": 0.0
+        },
+        "split.csv": {
+          "rows": 123,
+          "cols": 4,
+          "max_abs_diff": 0.0
+        }
+      },
+      "max_abs_diff_across_all_csv": 0.0,
+      "status": "PASS"
+    },
+    "ALL": {
+      "round1_run_id": "ALL-e768c788f0534a62",
+      "round2_run_id": "ALL-9057baf9c0334d34",
+      "input_sha256": "fd974a8f1c214d5037ccabef9e81582ca7756e19935bf33bc1fdba5d3f7130d6",
+      "rows": 123,
+      "subjects": 123,
+      "csv_comparisons": {
+        "age_bias.csv": {
+          "rows": 0,
+          "cols": 2,
+          "max_abs_diff": 0.0
+        },
+        "calibration.csv": {
+          "rows": 59,
+          "cols": 4,
+          "max_abs_diff": 0.0
+        },
+        "comparisons.csv": {
+          "rows": 60,
+          "cols": 6,
+          "max_abs_diff": 0.0
+        },
+        "contributions.csv": {
+          "rows": 2327,
+          "cols": 3,
+          "max_abs_diff": 0.0
+        },
+        "coverage.csv": {
+          "rows": 20,
+          "cols": 4,
+          "max_abs_diff": 0.0
+        },
+        "fallback.csv": {
+          "rows": 3,
+          "cols": 8,
+          "max_abs_diff": 0.0
+        },
+        "features.csv": {
+          "rows": 123,
+          "cols": 7,
+          "max_abs_diff": 0.0
+        },
+        "input.csv": {
+          "rows": 123,
+          "cols": 29,
+          "max_abs_diff": 0.0
+        },
+        "metrics.csv": {
+          "rows": 19,
+          "cols": 6,
+          "max_abs_diff": 0.0
+        },
+        "oof.csv": {
+          "rows": 90,
+          "cols": 8,
+          "max_abs_diff": 0.0
+        },
+        "predictions.csv": {
+          "rows": 30,
+          "cols": 21,
+          "max_abs_diff": 0.0
+        },
+        "qc.csv": {
+          "rows": 3,
+          "cols": 5,
+          "max_abs_diff": 0.0
+        },
+        "records.csv": {
+          "rows": 123,
+          "cols": 14,
+          "max_abs_diff": 0.0
+        },
+        "split.csv": {
+          "rows": 123,
+          "cols": 4,
+          "max_abs_diff": 0.0
+        }
+      },
+      "max_abs_diff_across_all_csv": 0.0,
+      "status": "PASS"
+    },
+    "extra_v1_consistency": {}
+  },
+  "metrics": {
+    "V1": {
+      "run_id": "V1-8aca0a685d724ab2",
+      "split_counts": {
+        "total_candidates": 119,
+        "complete": 119,
+        "train": 89,
+        "test": 30,
+        "excluded_incomplete": 0
+      },
+      "train_test_disjoint": true,
+      "predictions_match_complete_test": true,
+      "max_metric_abs_err": 8.326672684688674e-17,
+      "max_comparison_delta_err": 8.326672684688674e-17,
+      "late_fusion_mean_err": 1.1102230246251565e-16,
+      "contributions_decomposition_err": 2.220446049250313e-16,
+      "metrics_recomputed": {
+        "baseline": {
+          "n": 30,
+          "AUPRC": 0.5,
+          "AUROC": 0.5,
+          "prevalence": 0.5,
+          "Brier": 0.25003156167150614,
+          "max_err": 5.551115123125783e-17
+        },
+        "structured": {
+          "n": 30,
+          "AUPRC": 0.8136425176131059,
+          "AUROC": 0.7822222222222222,
+          "prevalence": 0.5,
+          "Brier": 0.1952496929656129,
+          "max_err": 0.0
+        },
+        "fluid": {
+          "n": 30,
+          "AUPRC": 0.446093481685438,
+          "AUROC": 0.3688888888888889,
+          "prevalence": 0.5,
+          "Brier": 0.2817678223022719,
+          "max_err": 0.0
+        },
+        "early": {
+          "n": 30,
+          "AUPRC": 0.8006917508622537,
+          "AUROC": 0.72,
+          "prevalence": 0.5,
+          "Brier": 0.22820668796219337,
+          "max_err": 8.326672684688674e-17
+        },
+        "boost": {
+          "n": 30,
+          "AUPRC": 0.7396583731026455,
+          "AUROC": 0.76,
+          "prevalence": 0.5,
+          "Brier": 0.23023925427751854,
+          "max_err": 2.7755575615628914e-17
+        },
+        "without_structured": {
+          "n": 30,
+          "AUPRC": 0.446093481685438,
+          "AUROC": 0.3688888888888889,
+          "prevalence": 0.5,
+          "Brier": 0.2817678223022719,
+          "max_err": 0.0
+        },
+        "without_fluid": {
+          "n": 30,
+          "AUPRC": 0.8136425176131059,
+          "AUROC": 0.7822222222222222,
+          "prevalence": 0.5,
+          "Brier": 0.1952496929656129,
+          "max_err": 0.0
+        },
+        "late": {
+          "n": 30,
+          "AUPRC": 0.7942827179206489,
+          "AUROC": 0.7288888888888889,
+          "prevalence": 0.5,
+          "Brier": 0.2121636163717213,
+          "max_err": 0.0
+        },
+        "stack": {
+          "n": 30,
+          "AUPRC": 0.8136425176131059,
+          "AUROC": 0.7822222222222222,
+          "prevalence": 0.5,
+          "Brier": 0.19390545710360768,
+          "max_err": 8.326672684688674e-17
+        }
+      },
+      "coverage": [
+        {
+          "model": "baseline",
+          "n": 119,
+          "total": 119,
+          "rate": 1.0
+        },
+        {
+          "model": "structured",
+          "n": 119,
+          "total": 119,
+          "rate": 1.0
+        },
+        {
+          "model": "fluid",
+          "n": 119,
+          "total": 119,
+          "rate": 1.0
+        },
+        {
+          "model": "early",
+          "n": 119,
+          "total": 119,
+          "rate": 1.0
+        },
+        {
+          "model": "boost",
+          "n": 119,
+          "total": 119,
+          "rate": 1.0
+        },
+        {
+          "model": "without_structured",
+          "n": 119,
+          "total": 119,
+          "rate": 1.0
+        },
+        {
+          "model": "without_fluid",
+          "n": 119,
+          "total": 119,
+          "rate": 1.0
+        },
+        {
+          "model": "late",
+          "n": 119,
+          "total": 119,
+          "rate": 1.0
+        },
+        {
+          "model": "stack",
+          "n": 119,
+          "total": 119,
+          "rate": 1.0
+        },
+        {
+          "model": "fallback",
+          "n": 119,
+          "total": 119,
+          "rate": 1.0
+        }
+      ]
+    },
+    "V2b": {
+      "run_id": "V2b-859937a7ee814c02",
+      "split_counts": {
+        "total_candidates": 123,
+        "complete": 123,
+        "train": 92,
+        "test": 31,
+        "excluded_incomplete": 0
+      },
+      "train_test_disjoint": true,
+      "predictions_match_complete_test": true,
+      "max_metric_abs_err": 8.326672684688674e-17,
+      "max_comparison_delta_err": 8.326672684688674e-17,
+      "late_fusion_mean_err": 1.1102230246251565e-16,
+      "contributions_decomposition_err": 2.220446049250313e-16,
+      "metrics_recomputed": {
+        "baseline": {
+          "n": 31,
+          "AUPRC": 0.4838709677419355,
+          "AUROC": 0.5,
+          "prevalence": 0.4838709677419355,
+          "Brier": 0.24976751631197028,
+          "max_err": 8.326672684688674e-17
+        },
+        "structured": {
+          "n": 31,
+          "AUPRC": 0.7620586216902006,
+          "AUROC": 0.7,
+          "prevalence": 0.4838709677419355,
+          "Brier": 0.2217022874659783,
+          "max_err": 0.0
+        },
+        "fluid": {
+          "n": 31,
+          "AUPRC": 0.6792740319719941,
+          "AUROC": 0.5791666666666666,
+          "prevalence": 0.4838709677419355,
+          "Brier": 0.24054334077572168,
+          "max_err": 2.7755575615628914e-17
+        },
+        "early": {
+          "n": 31,
+          "AUPRC": 0.8071911659938529,
+          "AUROC": 0.7250000000000001,
+          "prevalence": 0.4838709677419355,
+          "Brier": 0.2083713577401904,
+          "max_err": 0.0
+        },
+        "boost": {
+          "n": 31,
+          "AUPRC": 0.7151389945023222,
+          "AUROC": 0.7416666666666667,
+          "prevalence": 0.4838709677419355,
+          "Brier": 0.20646435053375264,
+          "max_err": 5.551115123125783e-17
+        },
+        "without_structured": {
+          "n": 31,
+          "AUPRC": 0.6792740319719941,
+          "AUROC": 0.5791666666666666,
+          "prevalence": 0.4838709677419355,
+          "Brier": 0.24054334077572168,
+          "max_err": 2.7755575615628914e-17
+        },
+        "without_fluid": {
+          "n": 31,
+          "AUPRC": 0.7620586216902006,
+          "AUROC": 0.7,
+          "prevalence": 0.4838709677419355,
+          "Brier": 0.2217022874659783,
+          "max_err": 0.0
+        },
+        "late": {
+          "n": 31,
+          "AUPRC": 0.7922604091500525,
+          "AUROC": 0.7041666666666666,
+          "prevalence": 0.4838709677419355,
+          "Brier": 0.22294572593092127,
+          "max_err": 2.7755575615628914e-17
+        },
+        "stack": {
+          "n": 31,
+          "AUPRC": 0.69296854996855,
+          "AUROC": 0.6541666666666667,
+          "prevalence": 0.4838709677419355,
+          "Brier": 0.23807704518487297,
+          "max_err": 5.551115123125783e-17
+        }
+      },
+      "coverage": [
+        {
+          "model": "baseline",
+          "n": 123,
+          "total": 123,
+          "rate": 1.0
+        },
+        {
+          "model": "structured",
+          "n": 123,
+          "total": 123,
+          "rate": 1.0
+        },
+        {
+          "model": "fluid",
+          "n": 123,
+          "total": 123,
+          "rate": 1.0
+        },
+        {
+          "model": "early",
+          "n": 123,
+          "total": 123,
+          "rate": 1.0
+        },
+        {
+          "model": "boost",
+          "n": 123,
+          "total": 123,
+          "rate": 1.0
+        },
+        {
+          "model": "without_structured",
+          "n": 123,
+          "total": 123,
+          "rate": 1.0
+        },
+        {
+          "model": "without_fluid",
+          "n": 123,
+          "total": 123,
+          "rate": 1.0
+        },
+        {
+          "model": "late",
+          "n": 123,
+          "total": 123,
+          "rate": 1.0
+        },
+        {
+          "model": "stack",
+          "n": 123,
+          "total": 123,
+          "rate": 1.0
+        },
+        {
+          "model": "fallback",
+          "n": 123,
+          "total": 123,
+          "rate": 1.0
+        }
+      ]
+    },
+    "V3": {
+      "run_id": "V3-0d7db40317a845f7",
+      "split_counts": {
+        "total_candidates": 123,
+        "complete": 120,
+        "train": 90,
+        "test": 30,
+        "excluded_incomplete": 3
+      },
+      "train_test_disjoint": true,
+      "predictions_match_complete_test": true,
+      "max_metric_abs_err": 3.552713678800501e-15,
+      "max_comparison_delta_err": 2.220446049250313e-16,
+      "late_fusion_mean_err": 1.4210854715202004e-14,
+      "contributions_decomposition_err": 7.105427357601002e-15,
+      "metrics_recomputed": {
+        "baseline": {
+          "n": 30,
+          "MAE": 15.20605545100424,
+          "RMSE": 17.89172599657945,
+          "R2": -0.3195853163814819,
+          "max_err": 0.0
+        },
+        "eeg": {
+          "n": 30,
+          "MAE": 13.503002813023723,
+          "RMSE": 15.553470322012432,
+          "R2": 0.002787745207648684,
+          "max_err": 8.413408858487514e-17
+        },
+        "erp": {
+          "n": 30,
+          "MAE": 12.855409927636293,
+          "RMSE": 15.28643980371301,
+          "R2": 0.036735182886158735,
+          "max_err": 1.7763568394002505e-15
+        },
+        "mri": {
+          "n": 30,
+          "MAE": 14.057266957351203,
+          "RMSE": 16.416895257621288,
+          "R2": -0.11100254015693656,
+          "max_err": 1.7763568394002505e-15
+        },
+        "early": {
+          "n": 30,
+          "MAE": 12.05873104875965,
+          "RMSE": 14.394434211868944,
+          "R2": 0.1458735017273004,
+          "max_err": 0.0
+        },
+        "boost": {
+          "n": 30,
+          "MAE": 13.475728429118165,
+          "RMSE": 15.063941955795409,
+          "R2": 0.0645722175406781,
+          "max_err": 1.7763568394002505e-15
+        },
+        "without_eeg": {
+          "n": 30,
+          "MAE": 12.730640092155772,
+          "RMSE": 15.290838362560649,
+          "R2": 0.03618075862287906,
+          "max_err": 3.552713678800501e-15
+        },
+        "without_erp": {
+          "n": 30,
+          "MAE": 13.198994388481367,
+          "RMSE": 15.446432353403786,
+          "R2": 0.016466015642225162,
+          "max_err": 1.7763568394002505e-15
+        },
+        "without_mri": {
+          "n": 30,
+          "MAE": 12.191028603470006,
+          "RMSE": 14.2516744285803,
+          "R2": 0.16273144204293777,
+          "max_err": 5.551115123125783e-17
+        },
+        "late": {
+          "n": 30,
+          "MAE": 13.29117724630621,
+          "RMSE": 15.46960472586975,
+          "R2": 0.013512853330300167,
+          "max_err": 6.765421556309548e-17
+        },
+        "stack": {
+          "n": 30,
+          "MAE": 12.348469633873723,
+          "RMSE": 14.506120571785976,
+          "R2": 0.13256775312810487,
+          "max_err": 1.7763568394002505e-15
+        }
+      },
+      "coverage": [
+        {
+          "model": "baseline",
+          "n": 123,
+          "total": 123,
+          "rate": 1.0
+        },
+        {
+          "model": "eeg",
+          "n": 123,
+          "total": 123,
+          "rate": 1.0
+        },
+        {
+          "model": "erp",
+          "n": 123,
+          "total": 123,
+          "rate": 1.0
+        },
+        {
+          "model": "mri",
+          "n": 120,
+          "total": 123,
+          "rate": 0.975609756097561
+        },
+        {
+          "model": "early",
+          "n": 120,
+          "total": 123,
+          "rate": 0.975609756097561
+        },
+        {
+          "model": "boost",
+          "n": 120,
+          "total": 123,
+          "rate": 0.975609756097561
+        },
+        {
+          "model": "without_eeg",
+          "n": 120,
+          "total": 123,
+          "rate": 0.975609756097561
+        },
+        {
+          "model": "without_erp",
+          "n": 120,
+          "total": 123,
+          "rate": 0.975609756097561
+        },
+        {
+          "model": "without_mri",
+          "n": 123,
+          "total": 123,
+          "rate": 1.0
+        },
+        {
+          "model": "late",
+          "n": 120,
+          "total": 123,
+          "rate": 0.975609756097561
+        },
+        {
+          "model": "stack",
+          "n": 120,
+          "total": 123,
+          "rate": 0.975609756097561
+        },
+        {
+          "model": "fallback",
+          "n": 123,
+          "total": 123,
+          "rate": 1.0
+        }
+      ],
+      "bag_verification": {
+        "bag_rows": 30,
+        "max_err_predicted_vs_early": 0.0,
+        "max_err_BAG_eq_predicted_minus_actual": 7.105427357601002e-15,
+        "max_err_adjusted_eq_BAG_minus_expected_bias": 3.552713678800501e-15,
+        "unadjusted_early_MAE": 12.05873104875965,
+        "adjusted_BAG_MAE_not_used": 4.645205618859427,
+        "metrics_csv_early_MAE": 12.05873104875965,
+        "uses_unadjusted_predictions": true
+      }
+    },
+    "ALL": {
+      "run_id": "ALL-9057baf9c0334d34",
+      "split_counts": {
+        "total_candidates": 123,
+        "complete": 120,
+        "train": 90,
+        "test": 30,
+        "excluded_incomplete": 3
+      },
+      "train_test_disjoint": true,
+      "predictions_match_complete_test": true,
+      "max_metric_abs_err": 8.326672684688674e-17,
+      "max_comparison_delta_err": 9.367506770274758e-17,
+      "late_fusion_mean_err": 1.6653345369377348e-16,
+      "contributions_decomposition_err": 4.440892098500626e-16,
+      "metrics_recomputed": {
+        "baseline": {
+          "n": 30,
+          "AUPRC": 0.5,
+          "AUROC": 0.5,
+          "prevalence": 0.5,
+          "Brier": 0.25049382716049373,
+          "max_err": 5.551115123125783e-17
+        },
+        "ms": {
+          "n": 30,
+          "AUPRC": 0.5752946449913995,
+          "AUROC": 0.5911111111111111,
+          "prevalence": 0.5,
+          "Brier": 0.25225835689964426,
+          "max_err": 5.551115123125783e-17
+        },
+        "fluid": {
+          "n": 30,
+          "AUPRC": 0.6136450925746255,
+          "AUROC": 0.6222222222222222,
+          "prevalence": 0.5,
+          "Brier": 0.24798259376744045,
+          "max_err": 5.551115123125783e-17
+        },
+        "eeg": {
+          "n": 30,
+          "AUPRC": 0.5314483238320005,
+          "AUROC": 0.4311111111111111,
+          "prevalence": 0.5,
+          "Brier": 0.25408076764406845,
+          "max_err": 5.551115123125783e-17
+        },
+        "hrv": {
+          "n": 30,
+          "AUPRC": 0.6409496706673118,
+          "AUROC": 0.5466666666666666,
+          "prevalence": 0.5,
+          "Brier": 0.2436269377814187,
+          "max_err": 0.0
+        },
+        "mri": {
+          "n": 30,
+          "AUPRC": 0.5702682015341861,
+          "AUROC": 0.5333333333333334,
+          "prevalence": 0.5,
+          "Brier": 0.2493284589822381,
+          "max_err": 0.0
+        },
+        "text": {
+          "n": 30,
+          "AUPRC": 0.689404181015636,
+          "AUROC": 0.6622222222222223,
+          "prevalence": 0.5,
+          "Brier": 0.23577135241955874,
+          "max_err": 2.7755575615628914e-17
+        },
+        "structured": {
+          "n": 30,
+          "AUPRC": 0.7205116813887428,
+          "AUROC": 0.6488888888888888,
+          "prevalence": 0.5,
+          "Brier": 0.23324300426567265,
+          "max_err": 5.551115123125783e-17
+        },
+        "early": {
+          "n": 30,
+          "AUPRC": 0.7304726457117762,
+          "AUROC": 0.7244444444444444,
+          "prevalence": 0.5,
+          "Brier": 0.2146175025851946,
+          "max_err": 0.0
+        },
+        "boost": {
+          "n": 30,
+          "AUPRC": 0.7189749552133453,
+          "AUROC": 0.7688888888888888,
+          "prevalence": 0.5,
+          "Brier": 0.19137988734915573,
+          "max_err": 2.7755575615628914e-17
+        },
+        "without_ms": {
+          "n": 30,
+          "AUPRC": 0.7188559588559589,
+          "AUROC": 0.72,
+          "prevalence": 0.5,
+          "Brier": 0.21297304509093987,
+          "max_err": 5.551115123125783e-17
+        },
+        "without_fluid": {
+          "n": 30,
+          "AUPRC": 0.7201551853943159,
+          "AUROC": 0.7155555555555555,
+          "prevalence": 0.5,
+          "Brier": 0.21444826252936894,
+          "max_err": 5.551115123125783e-17
+        },
+        "without_eeg": {
+          "n": 30,
+          "AUPRC": 0.6993056678095041,
+          "AUROC": 0.72,
+          "prevalence": 0.5,
+          "Brier": 0.21330454866733917,
+          "max_err": 5.551115123125783e-17
+        },
+        "without_hrv": {
+          "n": 30,
+          "AUPRC": 0.6835622661938451,
+          "AUROC": 0.6755555555555555,
+          "prevalence": 0.5,
+          "Brier": 0.22259256095545638,
+          "max_err": 8.326672684688674e-17
+        },
+        "without_mri": {
+          "n": 30,
+          "AUPRC": 0.7304726457117762,
+          "AUROC": 0.7244444444444444,
+          "prevalence": 0.5,
+          "Brier": 0.21457029485545034,
+          "max_err": 5.551115123125783e-17
+        },
+        "without_text": {
+          "n": 30,
+          "AUPRC": 0.7673893883893883,
+          "AUROC": 0.6977777777777778,
+          "prevalence": 0.5,
+          "Brier": 0.2295027035345266,
+          "max_err": 0.0
+        },
+        "without_structured": {
+          "n": 30,
+          "AUPRC": 0.6633057750294256,
+          "AUROC": 0.6088888888888889,
+          "prevalence": 0.5,
+          "Brier": 0.23563074419353797,
+          "max_err": 5.551115123125783e-17
+        },
+        "late": {
+          "n": 30,
+          "AUPRC": 0.6748362884678674,
+          "AUROC": 0.6844444444444444,
+          "prevalence": 0.5,
+          "Brier": 0.24081374149375306,
+          "max_err": 2.7755575615628914e-17
+        },
+        "stack": {
+          "n": 30,
+          "AUPRC": 0.7319385978882545,
+          "AUROC": 0.68,
+          "prevalence": 0.5,
+          "Brier": 0.23834886034569222,
+          "max_err": 2.7755575615628914e-17
+        }
+      },
+      "coverage": [
+        {
+          "model": "baseline",
+          "n": 123,
+          "total": 123,
+          "rate": 1.0
+        },
+        {
+          "model": "ms",
+          "n": 123,
+          "total": 123,
+          "rate": 1.0
+        },
+        {
+          "model": "fluid",
+          "n": 123,
+          "total": 123,
+          "rate": 1.0
+        },
+        {
+          "model": "eeg",
+          "n": 123,
+          "total": 123,
+          "rate": 1.0
+        },
+        {
+          "model": "hrv",
+          "n": 123,
+          "total": 123,
+          "rate": 1.0
+        },
+        {
+          "model": "mri",
+          "n": 120,
+          "total": 123,
+          "rate": 0.975609756097561
+        },
+        {
+          "model": "text",
+          "n": 123,
+          "total": 123,
+          "rate": 1.0
+        },
+        {
+          "model": "structured",
+          "n": 123,
+          "total": 123,
+          "rate": 1.0
+        },
+        {
+          "model": "early",
+          "n": 120,
+          "total": 123,
+          "rate": 0.975609756097561
+        },
+        {
+          "model": "boost",
+          "n": 120,
+          "total": 123,
+          "rate": 0.975609756097561
+        },
+        {
+          "model": "without_ms",
+          "n": 120,
+          "total": 123,
+          "rate": 0.975609756097561
+        },
+        {
+          "model": "without_fluid",
+          "n": 120,
+          "total": 123,
+          "rate": 0.975609756097561
+        },
+        {
+          "model": "without_eeg",
+          "n": 120,
+          "total": 123,
+          "rate": 0.975609756097561
+        },
+        {
+          "model": "without_hrv",
+          "n": 120,
+          "total": 123,
+          "rate": 0.975609756097561
+        },
+        {
+          "model": "without_mri",
+          "n": 123,
+          "total": 123,
+          "rate": 1.0
+        },
+        {
+          "model": "without_text",
+          "n": 120,
+          "total": 123,
+          "rate": 0.975609756097561
+        },
+        {
+          "model": "without_structured",
+          "n": 120,
+          "total": 123,
+          "rate": 0.975609756097561
+        },
+        {
+          "model": "late",
+          "n": 120,
+          "total": 123,
+          "rate": 0.975609756097561
+        },
+        {
+          "model": "stack",
+          "n": 120,
+          "total": 123,
+          "rate": 0.975609756097561
+        },
+        {
+          "model": "fallback",
+          "n": 123,
+          "total": 123,
+          "rate": 1.0
+        }
+      ]
+    }
+  },
+  "flow": {
+    "V1": {
+      "run_id": "V1-8aca0a685d724ab2",
+      "input_rows": 246,
+      "input_subjects": 123,
+      "valid_rows": 241,
+      "paired_subjects": 119,
+      "excluded_subjects": 4,
+      "excluded_breakdown": {
+        "C": "缺少追蹤訪視 M6",
+        "S120": "重複鍵 (sample_id / subject_id+visit_id)",
+        "S121": "單位錯誤 (M6 unit='mg' != 'NPX')",
+        "S122": "基線 ptx3 缺值 (漏測)"
+      },
+      "qc_count": 7,
+      "train_subjects": 89,
+      "test_subjects": 30,
+      "hand_calc_ABC_delta_ptx3": [
+        -3.0,
+        2.0,
+        null
+      ]
+    },
+    "V2a": {
+      "run_id": "V2a-f64b2c7313404b48",
+      "input_rows": 246,
+      "input_subjects": 123,
+      "valid_rows": 246,
+      "paired_subjects": 123,
+      "protein_paired_nonnull": 123,
+      "phosphosite_paired_nonnull": 105,
+      "phosphosite_missing_subjects": 18,
+      "qc_count": 36,
+      "batches": {
+        "b0": {
+          "protein": {
+            "coverage": 1.0,
+            "missing": 0.0
+          },
+          "phosphosite": {
+            "coverage": 0.8548387096774194,
+            "missing": 0.14516129032258066
+          }
+        },
+        "b1": {
+          "protein": {
+            "coverage": 1.0,
+            "missing": 0.0
+          },
+          "phosphosite": {
+            "coverage": 0.8524590163934426,
+            "missing": 0.14754098360655737
+          }
+        }
+      },
+      "hand_calc_A_log2_protein": 1.0
+    },
+    "V2b": {
+      "run_id": "V2b-859937a7ee814c02",
+      "input_rows": 123,
+      "input_subjects": 123,
+      "complete_subjects": 123,
+      "train_subjects": 92,
+      "test_subjects": 31,
+      "qc_count": 0,
+      "hand_calc_A_ratio": 4.0,
+      "eight_log10_ratios_verified": true
+    },
+    "V2c": {
+      "run_id": "V2c-f33188a8fc2948fa",
+      "input_rows": 9,
+      "input_subjects": 3,
+      "comparable_rows": 6,
+      "interrupted_rows": 3,
+      "u2_statuses": {
+        "A": "無法採樣",
+        "B": "未檢出",
+        "C": "漏採"
+      },
+      "qc_count": 3,
+      "research_status": "BLOCKED",
+      "hand_calc_U0_to_U1_delta": 2.0
+    },
+    "V3": {
+      "run_id": "V3-0d7db40317a845f7",
+      "input_rows": 123,
+      "input_subjects": 123,
+      "modality_coverage": {
+        "eeg": 123,
+        "erp": 123,
+        "mri": 120
+      },
+      "extra_modalities": {
+        "genetic": "未提供",
+        "cognition": "未提供"
+      },
+      "complete_subjects": 120,
+      "train_subjects": 90,
+      "test_subjects": 30,
+      "fallback_partial_subjects": [
+        "S120",
+        "S121",
+        "S122"
+      ],
+      "train_median_age_baseline": 44.192073347177306,
+      "qc_count": 3
+    },
+    "ALL": {
+      "run_id": "ALL-9057baf9c0334d34",
+      "input_rows": 123,
+      "input_subjects": 123,
+      "modality_coverage": {
+        "ms": 123,
+        "fluid": 123,
+        "eeg": 123,
+        "hrv": 123,
+        "mri": 120,
+        "text": 123,
+        "structured": 123
+      },
+      "complete_subjects": 120,
+      "train_subjects": 90,
+      "test_subjects": 30,
+      "fallback_partial_subjects": [
+        "S120",
+        "S121",
+        "S122"
+      ],
+      "max_eeg_alpha_recompute_err": 7.105427357601002e-15,
+      "max_hrv_rmssd_recompute_err": 7.105427357601002e-15,
+      "qc_count": 3
+    }
+  },
+  "MS3D": {
+    "DEMO1": {
+      "residues": 80,
+      "covered": 8,
+      "mean": 79.0
+    },
+    "DEMO2": {
+      "residues": 60,
+      "covered": 8,
+      "mean": 79.0
+    }
+  }
+}

@@ -1,0 +1,12 @@
+﻿
+[*] AlphaFold pLDDT Metrics for Accession: P26022
+-----------------------------------------------------------------
+  -> Overall Global pLDDT   : 76.75
+  -> Fraction Very Low (<50): 0.163 (16.3%)
+  -> Fraction Low (50-70)   : 0.247 (24.7%)
+  -> Fraction Confident     : 0.110 (11.0%)
+  -> Fraction Very High     : 0.480 (48.0%)
+-----------------------------------------------------------------
+[*] pLDDT Conclusion:
+  -> Protein has moderate prediction confidence. Certain regions might be flexible or poorly predicted.
+

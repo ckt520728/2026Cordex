@@ -1,0 +1,14 @@
+﻿
+[*] Analyzing Predicted Aligned Error (PAE) from AF-O95750-F1-predicted_aligned_error_v6.json...
+  -> PAE Matrix Shape: 216x216
+  -> Mean Error: 16.24 Å
+  -> Max Error: 31.00 Å (suggests max possible distance between domains)
+  -> Min Error: 0.00 Å
+  -> Fraction of confident residue pairs (<5Å PAE): 33.0%
+
+[*] Domain Boundary Analysis:
+  -> Number of distinct Global Domains detected: 1
+     Domain 1: residues 51 - 170 (Length: 120 AAs)
+
+[*] PAE Structural Conclusion:
+  -> The protein consists of a single well-folded, rigid composite domain.

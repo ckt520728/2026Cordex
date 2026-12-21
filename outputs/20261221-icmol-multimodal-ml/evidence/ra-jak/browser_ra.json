@@ -1,0 +1,10 @@
+{
+  "download": true,
+  "offline": true,
+  "rotation": true,
+  "mobile": true,
+  "selection": 3,
+  "domain": true,
+  "pae": true,
+  "page_errors": []
+}

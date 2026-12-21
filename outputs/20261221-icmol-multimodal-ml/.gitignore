@@ -1,0 +1,7 @@
+/runs/
+/Reference/
+*.joblib
+*.pkl
+*.mzML
+*.raw
+.licenses/

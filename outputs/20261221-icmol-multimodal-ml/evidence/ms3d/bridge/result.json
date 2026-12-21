@@ -1,0 +1,14 @@
+{
+  "PineBioML": "237218ee9c6a036d0780073599f0f791c6230b4a",
+  "omixis": "ccc9908920112cfbe9bfdb36798607f37e2be440",
+  "version": "1.3.0.8",
+  "source": "官方標準品加合成強度，未執行 OMIXIS",
+  "shape": [
+    3,
+    2
+  ],
+  "dropped": [
+    "ms_147.07925_0.5062"
+  ],
+  "train": 2
+}

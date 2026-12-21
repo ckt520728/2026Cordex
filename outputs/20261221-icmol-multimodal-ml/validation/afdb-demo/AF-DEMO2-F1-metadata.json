@@ -1,0 +1,13 @@
+{
+  "modelEntityId": "AF-DEMO2-F1",
+  "uniprotAccession": "DEMO2",
+  "sequence": "NGNVIFYMCADPSKCIYMYVARQMGPDKLYVGMEWVGPPESMSMAHAWVTHCVWCLCSSD",
+  "sequenceStart": 1,
+  "sequenceEnd": 60,
+  "latestVersion": 1,
+  "taxId": 9606,
+  "isComplex": false,
+  "uniprotDescription": "合成示範蛋白 2",
+  "gene": "SIM2",
+  "simulated": true
+}

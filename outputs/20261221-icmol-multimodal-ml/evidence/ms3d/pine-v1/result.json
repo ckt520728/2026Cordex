@@ -1,0 +1,12 @@
+{
+  "PineBioML": "237218ee9c6a036d0780073599f0f791c6230b4a",
+  "omixis": "ccc9908920112cfbe9bfdb36798607f37e2be440",
+  "version": "1.3.0.8",
+  "source": "本機引擎特徵",
+  "shape": [
+    119,
+    8
+  ],
+  "dropped": [],
+  "train": 89
+}
