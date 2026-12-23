@@ -1,0 +1,20 @@
+# 2026Cordex GitHub Pages
+# 只讓網站需要的檔案進 Jekyll；日記與專案文件不解析，避免範例文字
+# （例如未跳脫的 Liquid 括號）讓整個 build 中止。
+exclude:
+  - "daily-*.md"
+  - "daily"
+  - "2026-*.md"
+  - "tasks.md"
+  - "scholar-research-review-skill.md"
+  - "facebook_essay_final.md"
+  - "homepage_blog_post_final.md"
+  - "2026 Codex 學習筆記"
+  - "2026 Daily algorithm"
+  - "2026-Codex-Book-Reader"
+  - "Codex 學習操作"
+  - "Codex 懶人包"
+  - "OpenCode_Skill"
+  - "plugins"
+  - "skills"
+  - ".claude-plugin"
