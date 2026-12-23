@@ -3,6 +3,8 @@
 # （例如未跳脫的 Liquid 括號）讓整個 build 中止。
 exclude:
   - "daily-*.md"
+  # 診斷報告包含 Liquid 錯誤示例，只留在 repo，不作為網站頁面。
+  - "github-pages-*-diagnosis-*.md"
   - "daily"
   - "2026-*.md"
   - "tasks.md"
